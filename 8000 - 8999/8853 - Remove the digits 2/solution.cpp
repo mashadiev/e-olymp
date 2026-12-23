@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int n, a, b, c, d, e;
+    cin >> n;
+    a = n / 10000;
+    b = n / 1000 % 10;
+    c = n / 100 % 10;
+    d = n % 100 / 10;
+    e = n % 10;
+    cout << b << d;
+
+    return 0;
+}

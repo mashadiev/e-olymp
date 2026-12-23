@@ -1,0 +1,5 @@
+a = input()
+b = ''.join(sorted(a))
+c = ''.join(sorted(a, reverse=True))
+print(b)
+print(c)
